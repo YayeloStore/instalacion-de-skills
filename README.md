@@ -2,21 +2,29 @@
 
 Página de venta del cepillo quitapelos de Yayelo Store. Al bajar, 120 cuadros muestran el cepillo limpiando un sofá.
 
-- `web/`: la página lista para subir a cualquier hosting estático. `h/` son los cuadros para computadora y `v/` los de celular.
+- `docs/`: la página lista para subir a cualquier hosting estático. `h/` son los cuadros para computadora y `v/` los de celular.
 - `animacion/`: el código que genera los cuadros en 3D.
 - `fotos-producto/`: fotos del producto usadas como referencia.
 
 Página actual: https://claude.ai/artifact/Xm6QtpzS22oWFVfBP1aRsh
 
+## Publicar en GitHub Pages
+
+1. Settings > General > Danger Zone > Change visibility > Public.
+2. Settings > Pages > Source: Deploy from a branch. Branch: `main`, carpeta `/docs`. Save.
+3. En unos minutos queda en https://yayelostore.github.io/instalacion-de-skills/
+
+Después, cada cambio en `docs/` que llegue a `main` se publica solo.
+
 ## Ver la página
 
-    cd web && python3 -m http.server 8000
+    cd docs && python3 -m http.server 8000
 
 Abre http://localhost:8000.
 
 ## Cambiar precio o enlaces
 
-Están en `web/index.html`. El precio ($19.99) no se actualiza solo si cambia en Shopify. Los botones usan `https://yayelostore.myshopify.com/cart/ID_DE_VARIANTE:1`.
+Están en `docs/index.html`. El precio ($19.99) no se actualiza solo si cambia en Shopify. Los botones usan `https://yayelostore.myshopify.com/cart/ID_DE_VARIANTE:1`.
 
 ## Volver a generar la animación
 
@@ -28,4 +36,4 @@ Están en `web/index.html`. El precio ($19.99) no se actualiza solo si cambia en
     ./comprimir.sh
     node capturas.js 390x844     # capturas para revisar
 
-`render.js full` y `macro.js` reemplazan las imágenes de `web/`.
+`render.js full` y `macro.js` reemplazan las imágenes de `docs/`.

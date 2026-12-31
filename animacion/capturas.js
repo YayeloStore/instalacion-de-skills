@@ -1,6 +1,6 @@
 const {chromium}=require('playwright'),http=require('http'),fs=require('fs');const [,,vp]=process.argv;
 require('fs').mkdirSync(__dirname+'/salida',{recursive:true});
-(async()=>{const R=__dirname+'/../web';const T={html:'text/html',jpg:'image/jpeg'};
+(async()=>{const R=__dirname+'/../docs';const T={html:'text/html',jpg:'image/jpeg'};
 const sv=http.createServer((q,r)=>{const f=R+(q.url.split('?')[0]=='/'?'/index.html':q.url.split('?')[0]);if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':T[f.split('.').pop()]});fs.createReadStream(f).pipe(r)}).listen(0);
 const [w,h]=vp.split('x').map(Number),b=await chromium.launch(),pg=await b.newPage({viewport:{width:w,height:h}});pg.on('pageerror',e=>console.log('ERR',e.message));
 await pg.goto('http://localhost:'+sv.address().port,{waitUntil:'commit'});
