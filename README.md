@@ -2,23 +2,23 @@
 
 Página de venta del cepillo quitapelos de Yayelo Store. Al bajar, 120 cuadros muestran el cepillo limpiando un sofá.
 
-- `docs/`: la página lista para subir a cualquier hosting estático. `h/` son los cuadros para computadora y `v/` los de celular.
+- `index.html` y las imágenes de la carpeta principal: la página publicada. `h/` son los cuadros para computadora y `v/` los de celular.
 - `animacion/`: el código que genera los cuadros en 3D.
 - `fotos-producto/`: fotos del producto usadas como referencia.
 
-Página actual: https://claude.ai/artifact/Xm6QtpzS22oWFVfBP1aRsh
+Página publicada: https://yayelostore.github.io/instalacion-de-skills/
 
 ## Publicar en GitHub Pages
 
 1. Settings > General > Danger Zone > Change visibility > Public.
-2. Settings > Pages > Source: Deploy from a branch. Branch: `main`, carpeta `/docs`. Save.
+2. Settings > Pages > Source: Deploy from a branch. Branch: `main`, carpeta `/ (root)`. Save.
 3. En unos minutos queda en https://yayelostore.github.io/instalacion-de-skills/
 
-Después, cada cambio en `docs/` que llegue a `main` se publica solo.
+Después, cada cambio que llegue a `main` se publica solo.
 
 ## Ver la página
 
-    cd docs && python3 -m http.server 8000
+    python3 -m http.server 8000
 
 Abre http://localhost:8000.
 
@@ -36,4 +36,4 @@ Están en `docs/index.html`. El precio ($19.99) no se actualiza solo si cambia e
     ./comprimir.sh
     node capturas.js 390x844     # capturas para revisar
 
-`render.js full` y `macro.js` reemplazan las imágenes de `docs/`.
+`render.js full` y `macro.js` reemplazan las imágenes de `h/` y `v/`.
