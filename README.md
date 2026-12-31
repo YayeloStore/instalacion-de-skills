@@ -24,7 +24,7 @@ Abre http://localhost:8000.
 
 ## Cambiar precio o enlaces
 
-Están en `docs/index.html`. El precio ($19.99) no se actualiza solo si cambia en Shopify. Los botones usan `https://yayelostore.myshopify.com/cart/ID_DE_VARIANTE:1`.
+Están en `index.html`. El precio ($19.99) no se actualiza solo si cambia en Shopify. Los botones usan `https://yayelostore.myshopify.com/cart/ID_DE_VARIANTE:1`.
 
 ## Volver a generar la animación
 
