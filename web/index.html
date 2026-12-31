@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Cepillo quitapelos</title>
+<meta name="claude:search" content="Página de venta en español de un cepillo quitapelos reutilizable para mascotas. Al bajar, una secuencia de 120 cuadros muestra el cepillo barriendo pelo de un sofá verde petróleo y la cámara entra en la fibra. Incluye pasos de uso, modelos con precio, dudas y compra. Landing page con video controlado por scroll, estilo Apple.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,400;112,600;112,800&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap">
+<style>
+:root{--noche:#062a2c;--tela:#0b6a68;--pelo:#f3d9a4;--blanco:#f7faf9}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--noche)}html.carga{overflow:hidden}
+body{margin:0;color-scheme:dark;background:var(--noche);color:var(--blanco);font:400 17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2{margin:0;font-weight:800;font-stretch:112%;text-transform:uppercase;line-height:1;letter-spacing:-.02em;text-wrap:balance;font-size:clamp(34px,5.2vw,68px)}
+h1 em,h2 em{font:italic 400 1.12em/1 Newsreader,Georgia,serif;text-transform:none;letter-spacing:-.02em;display:inline-block}
+h1{font-size:clamp(40px,6vw,84px)}p{margin:0;max-width:44ch}img{display:block;max-width:100%;height:auto}a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border-radius:99px;background:var(--pelo);color:#062a2c;font-weight:600;text-decoration:none}
+.btn:hover{background:#fff}:focus-visible{outline:3px solid var(--pelo);outline-offset:4px}
+
+/* película */
+#film{height:820vh;position:relative}
+#vista{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--noche)}
+#escena{position:absolute;will-change:transform}
+#escena canvas,#macro{position:absolute;display:block}
+#escena canvas{inset:0;width:100%;height:100%}
+#macro{width:25%;height:25%;max-width:none;opacity:0}
+#velo{position:absolute;inset:0;background:#041f21;opacity:0}
+.sombra{position:absolute;inset:0;background:linear-gradient(90deg,#041f21f2 0,#041f21b8 34%,#041f2100 66%)}
+.capa{position:absolute;inset:0;padding:96px max(6vw,20px) 6vh;visibility:hidden;opacity:0}
+.capa>div{position:relative}
+#hero{visibility:visible;opacity:1;display:flex;flex-direction:column;justify-content:center}
+#hero h1{max-width:9.5em}#hero p{margin:20px 0 26px;max-width:34ch}
+#hero dl{display:flex;gap:clamp(20px,3vw,44px);margin:clamp(28px,5vh,52px) 0 0}
+#hero dl div{display:flex;flex-direction:column-reverse}
+dt{font-size:14px;line-height:1.35;max-width:13ch}dd{margin:0;font-weight:800;font-size:clamp(26px,3vw,42px);line-height:1.1;white-space:nowrap}
+#barre{display:flex;align-items:flex-end}#barre p{margin-top:16px}
+#barre .sombra,#fibra .sombra{background:linear-gradient(0deg,#041f21f2 0,#041f2199 28%,#041f2100 58%)}
+#pelo{display:grid;place-items:center;padding:0}
+#pelo span{font-weight:800;font-stretch:112%;font-size:clamp(110px,25vw,430px);line-height:.8;margin-right:5vw;letter-spacing:-.03em;-webkit-text-stroke:2px white;color:transparent}
+#fibra{display:flex;align-items:center;justify-content:center;text-align:center}#fibra p{margin:18px auto 0}
+.et{position:absolute;opacity:0;font-weight:600;font-size:15px;line-height:1.3;white-space:nowrap;pointer-events:none}
+.et i{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:var(--pelo);border:3px solid var(--noche)}
+.et b{position:absolute;left:0;bottom:44px;transform:translateX(-22px);background:var(--noche);padding:9px 14px;border-radius:8px;font-weight:600}
+.et::before{content:"";position:absolute;left:-1px;bottom:0;width:2px;height:46px;background:var(--pelo)}
+header{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px max(6vw,20px);pointer-events:none}
+header::before{content:"";position:absolute;inset:0 0 -30px;background:linear-gradient(#041f21cc,#041f2100);z-index:-1}body.alto header::before{display:none}
+header a{pointer-events:auto;text-decoration:none;font-weight:800;padding:10px 0}header .btn{min-height:44px;padding:6px 20px;font-weight:600;font-size:15px}
+#menu{position:fixed;right:max(2.4vw,14px);top:50%;transform:translateY(-50%);z-index:5;display:grid}
+#menu a{display:flex;align-items:center;justify-content:flex-end;gap:10px;min-height:44px;font-size:13px;font-weight:600;text-decoration:none;text-shadow:0 0 8px #041f21,0 0 3px #041f21}
+#menu a::after{content:"";width:8px;height:2px;background:currentColor;transition:width .3s}#menu a.on::after{width:24px}#menu a.on{color:var(--pelo)}
+body.claro #menu a{color:#0a3a3c;text-shadow:none}body.claro #menu a.on{color:#0b6a68}
+body.alto header>a:first-child{color:#0a3a3c}body.alto header .btn{background:#062a2c;color:#fff}
+#carga{position:fixed;left:50%;bottom:34px;transform:translateX(-50%);z-index:9;width:200px;text-align:center;font-size:14px;font-weight:600;background:#041f21e6;padding:12px 16px;border-radius:12px;font-variant-numeric:tabular-nums}
+#carga span{display:block;height:3px;background:#ffffff33;margin-top:8px;border-radius:3px;overflow:hidden}#carga i{display:block;height:100%;width:0;background:var(--pelo)}
+#carga.fin{display:none}
+
+/* secciones */
+.band{padding:clamp(64px,9vw,130px) max(9vw,150px) clamp(64px,9vw,130px) max(6vw,20px)}
+.uso{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center;background:var(--noche)}
+.uso img{width:100%;border-radius:6px}
+ol{list-style:none;margin:36px 0 0;padding:0}li{padding:20px 0;border-top:1px solid #ffffff2e}li b{display:block;font-size:20px;line-height:1.3;margin-bottom:4px}
+#modelos{background:#fff;color:#062a2c}
+.rejilla{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.6vw,40px);margin-top:44px}
+.rejilla div{display:grid;gap:4px;align-content:start}.rejilla img{width:100%;margin-bottom:12px}
+.rejilla b{font-size:21px}.rejilla a{margin-top:14px;background:#062a2c;color:#fff}.rejilla a:hover{background:var(--tela)}
+#modelos :focus-visible{outline-color:#0b6a68}
+.dudas{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(30px,6vw,90px);background:var(--tela)}
+.dudas dl{margin:0}.dudas dt{font-size:20px;font-weight:600;max-width:none}.dudas dd{font:inherit;font-size:17px;line-height:1.55;font-weight:400;white-space:normal;margin:6px 0 26px;padding-bottom:26px;border-bottom:1px solid #ffffff40;max-width:60ch}
+.dudas dd:last-child{border:0;margin:0;padding:0}
+.fin2{padding-inline:20px;text-align:center;display:grid;justify-items:center;gap:26px}.fin2 .btn{min-height:60px;padding:12px 38px;font-size:19px}
+footer{padding:26px max(9vw,20px) 40px;font-size:14px;display:flex;flex-wrap:wrap;gap:6px 26px;border-top:1px solid #ffffff2e}footer a{padding:10px 0}footer p{flex-basis:100%;max-width:none}
+
+@media(max-width:900px){.rejilla{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){header::before{bottom:0}.uso,.dudas{grid-template-columns:minmax(0,1fr)}.uso img{order:2}
+ #menu{right:10px;top:31%}#menu a:not(.on),body.fuera #menu a{font-size:0;gap:0}.band{padding-right:34px}#menu a{min-height:36px}
+ .rejilla .btn{padding:8px 10px;font-size:15px}}
+@media(max-aspect-ratio:17/20){.capa{padding-top:78px;padding-bottom:26px}#hero{justify-content:space-between}
+ #hero .sombra,.sombra{background:linear-gradient(180deg,#041f21e6 0,#041f2166 26%,#041f2100 42%,#041f2199 62%,#041f21f5 80%)}
+ #hero p{margin:0 0 16px}#hero dl{margin-top:22px}#pelo span{font-size:31vw;margin:26vh 0 0}#fibra{align-items:flex-end;padding-bottom:16vh}#e2 b{transform:translateX(calc(-100% + 22px))}}
+@media(prefers-reduced-motion:reduce){#menu a::after{transition:none}}
+</style></head>
+<body>
+<header><a href="https://yayelostore.myshopify.com">Yayelo Store</a><a class="btn" href="https://yayelostore.myshopify.com/cart/50958347763971:1">Comprar, $19.99</a></header>
+<nav id="menu" aria-label="Secciones"><a href="#barrer" class="on">BARRER</a><a href="#pelos">PELO</a><a href="#adentro">FIBRA</a><a href="#modelos">MODELOS</a></nav>
+
+<main>
+<section id="film"><div id="vista">
+ <div id="escena"><canvas id="lienzo" role="img" aria-label="Un cepillo gris y blanco barre pelo de mascota de un sofá verde, se voltea y muestra el pelo atrapado en la fibra"></canvas><img id="macro" alt="">
+  <div class="et" id="e1"><i></i><b>Fibra que atrapa el pelo</b></div><div class="et" id="e2"><i></i><b>12.2 in de punta a punta</b></div></div>
+ <div id="velo"></div>
+ <div class="capa" id="hero"><div class="sombra" style="position:absolute"></div><div><h1>Tu sofá no <em>necesita abrigo.</em></h1></div>
+  <div><p>Cepillo reutilizable para el pelo de perro y gato en sofás, ropa, alfombras y el carro.</p><a class="btn" href="https://yayelostore.myshopify.com/cart/50958347763971:1">Comprar, $19.99</a>
+  <dl><div><dt>de largo, modelo gris</dt><dd>12.2 in</dd></div><div><dt>repuestos que comprar</dt><dd>0</dd></div><div><dt>para pedir devolución</dt><dd>14 días</dd></div></dl></div></div>
+ <div class="capa" id="barre"><div class="sombra" style="position:absolute"></div><div><h2>Pasadas cortas, <em>una sola dirección.</em></h2><p>Sin hojas adhesivas y sin baterías. Donde haya más pelo, repites.</p></div></div>
+ <div class="capa" id="pelo"><span>PELO</span></div>
+ <div class="capa" id="fibra"><div><h2>Mira dónde <em>terminó todo.</em></h2><p>Sale del sofá y se queda en la fibra. Lo quitas del cepillo y lo vuelves a usar.</p></div></div>
+</div></section>
+
+<section class="band uso"><img src="bufanda.jpg" width="800" height="800" loading="lazy" alt="El cepillo gris sobre una bufanda negra con mechones de pelo blanco">
+ <div><h2>Tres pasos, <em>cero repuestos.</em></h2><ol><li><b>Cepilla</b>Pasadas cortas, siempre hacia el mismo lado.</li><li><b>Repite</b>Vuelve a pasar donde haya más pelo.</li><li><b>Límpialo y guárdalo</b>Retira el pelo recogido. Cabe junto a la puerta o en el carro.</li></ol></div></section>
+
+<section class="band" id="modelos"><h2>Elige el tuyo <em>por tamaño.</em></h2><div class="rejilla" id="rejilla"></div></section>
+
+<section class="band dudas"><h2>Sin promesas <em>peludas.</em></h2><dl>
+ <dt>¿Saca el pelo metido en una alfombra gruesa?</dt><dd>Trabaja mejor con pelo suelto, en la superficie. Las telas gruesas o con textura pueden necesitar varias pasadas.</dd>
+ <dt>¿Sirve en telas delicadas?</dt><dd>Prueba primero en un área pequeña.</dd>
+ <dt>¿Puedo devolverlo?</dt><dd>Tienes 14 días desde la entrega para pedir la devolución, sin usar, en su empaque original y con prueba de compra. Tú pagas el envío de vuelta, salvo que llegue dañado, defectuoso o equivocado.</dd>
+ <dt>¿A dónde envían y cuánto cuesta?</dt><dd>A Puerto Rico y Estados Unidos. El costo sale al pagar, antes de confirmar la compra.</dd>
+ <dt>¿Cómo pago?</dt><dd>Al tocar Comprar se abre el pago de Yayelo Store en Shopify. Ahí pones tu dirección y completas el pedido.</dd></dl></section>
+
+<section class="band fin2"><h2>Él suelta pelo. <em>Tú tienes cepillo.</em></h2><a class="btn" href="https://yayelostore.myshopify.com/cart/50958347763971:1">Comprar el gris, $19.99</a></section>
+</main>
+<footer><a href="https://yayelostore.myshopify.com">Yayelo Store</a><a href="https://yayelostore.myshopify.com/pages/contact">Contacto</a><a href="https://yayelostore.myshopify.com/policies/shipping-policy">Envíos</a><a href="https://yayelostore.myshopify.com/policies/refund-policy">Devoluciones</a><a href="https://yayelostore.myshopify.com/policies/privacy-policy">Privacidad</a><a href="https://yayelostore.myshopify.com/policies/terms-of-service">Términos</a><p>La secuencia del sofá es una animación 3D ilustrativa. El resultado real depende de la tela y del pelo.</p></footer>
+<div id="carga" role="status">Cargando <b id="pct">0%</b><span><i id="barra"></i></span></div>
+
+<script>
+{
+const $=i=>document.getElementById(i),N=120,raiz=document.documentElement;
+// Todo en fracciones de la imagen (0 a 1): centro de la fibra y puntos de las etiquetas
+const SETS={h:{w:1280,h:720,o:[.4078,.4443],e1:[.3,.42],e2:[.77,.72]},v:{w:640,h:1138,o:[.4479,.3495],e1:[.4,.5],e2:[.72,.8]}};
+const FIN=.7,HOLD=.8;                       // hasta .7 corren los cuadros; de .8 a 1 se entra en la fibra
+const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const film=$('film'),vista=$('vista'),esc=$('escena'),cv=$('lienzo'),cx=cv.getContext('2d'),macro=$('macro');
+let set='',fotos=[],listo=false,ultimo=-1,p=0;
+
+const M=[['gris','Gris','12.2 in, mango largo',50958347763971],['azul','Azul','12.2 in, mango largo',50958347796739],['vino','Vino','9.4 in, para colgar',50958347731203],['rojo','Rojo','8.3 in, el más corto',50958347698435]];
+$('rejilla').innerHTML=M.map(m=>`<div><img src="${m[0]}.jpg" width="600" height="600" loading="lazy" alt="Cepillo ${m[1].toLowerCase()} con sus medidas"><b>${m[1]}</b><span>${m[2]}</span><span>$19.99</span><a class="btn" href="https://yayelostore.myshopify.com/cart/${m[3]}:1">Comprar ${m[1].toLowerCase()}</a></div>`).join('');
+
+const cual=()=>innerWidth/innerHeight<.85?'v':'h';
+async function cargar(s){
+  set=s;listo=false;ultimo=-1;raiz.classList.add('carga');$('carga').classList.remove('fin');
+  const S=SETS[s];cv.width=S.w;cv.height=S.h;
+  macro.style.left=S.o[0]*75+'%';macro.style.top=S.o[1]*75+'%';
+  for(const e of['e1','e2']){$(e).style.left=S[e][0]*100+'%';$(e).style.top=S[e][1]*100+'%'}
+  medir();
+  let n=0;const total=N+1,avance=()=>{if(set!==s)return;n++;const v=Math.round(n/total*100);$('pct').textContent=v+'%';$('barra').style.width=v+'%'};
+  $('pct').textContent='0%';$('barra').style.width='0';
+  const una=async(im,src,k)=>{for(let i=0;i<2;i++){im.src=src+(i?'?r':'');try{await im.decode();break}catch{}}
+    avance();if(k===0&&set===s&&im.naturalWidth)cx.drawImage(im,0,0,S.w,S.h)};
+  const L=Array.from({length:N},()=>new Image());fotos=L;
+  await una(L[0],s+'/000.jpg',0);
+  await Promise.all([una(macro,s+'/macro.jpg'),...L.slice(1).map((im,i)=>una(im,`${s}/${String(i+1).padStart(3,'0')}.jpg`))]);
+  if(set!==s)return;
+  listo=true;raiz.classList.remove('carga');$('carga').classList.add('fin');
+}
+function medir(){const S=SETS[set],W=vista.clientWidth,H=vista.clientHeight,k=Math.max(W/S.w,H/S.h),w=S.w*k,h=S.h*k;
+  esc.style.cssText=`width:${w}px;height:${h}px;left:${(W-w)/2}px;top:${(H-h)/2}px;transform-origin:${S.o[0]*100}% ${S.o[1]*100}%`;ultimo=-1}
+const cl=x=>Math.max(0,Math.min(1,x)),tramo=(x,a,b)=>cl((x-a)/(b-a));
+const ver=(id,o)=>{const e=$(id);e.style.opacity=o;e.style.visibility=o>.01?'visible':'hidden'};
+const entre=(x,a,b,c,d)=>Math.min(tramo(x,a,b),1-tramo(x,c,d));
+
+function pintar(){
+  requestAnimationFrame(pintar);
+  const alto=film.offsetHeight-vista.clientHeight,meta=cl(scrollY/(alto||1));
+  p=quieto||Math.abs(meta-p)<.0002?meta:p+(meta-p)*.22;
+  if(listo){const c=Math.round(cl(p/FIN)*(N-1));if(c!==ultimo){const im=fotos[c];if(im.naturalWidth)cx.drawImage(im,0,0,cv.width,cv.height);ultimo=c}}
+  const d=tramo(p,HOLD,.97),z=quieto?1:Math.pow(4,d*d*(3-2*d));   // 1 a 4
+  esc.style.transform=`scale(${z})`;macro.style.opacity=quieto?0:tramo(z,1.15,2);
+  ver('hero',1-tramo(p,.02,.08));$('hero').inert=p>.06;
+  ver('barre',entre(p,.12,.16,.31,.36));ver('pelo',entre(p,.4,.45,.6,.65));
+  const et=entre(p,.68,.71,.79,.82);$('e1').style.opacity=$('e2').style.opacity=et;
+  $('velo').style.opacity=.6*tramo(p,.9,.98);ver('fibra',tramo(p,.91,.97));
+  const y=scrollY,mo=$('modelos'),mt=mo.offsetTop,mb=mt+mo.offsetHeight,medio=y+innerHeight/2;
+  const act=medio>=mt?3:p>=HOLD?2:p>=.38?1:0;
+  document.querySelectorAll('#menu a').forEach((a,i)=>{a.classList.toggle('on',i===act);i===act?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});
+  const B=document.body.classList;B.toggle('claro',medio>mt&&medio<mb);B.toggle('alto',y+36>mt&&y+36<mb);B.toggle('fuera',y>film.offsetHeight-innerHeight/2);
+}
+$('menu').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();if(!listo)return;
+  const i=[...a.parentNode.children].indexOf(a),alto=film.offsetHeight-vista.clientHeight;
+  scrollTo({top:i===3?$('modelos').offsetTop:[0,.5,.98][i]*alto,behavior:quieto?'auto':'smooth'})});
+addEventListener('resize',()=>{const s=cual();s!==set?cargar(s):medir()});
+cargar(cual());pintar();
+}
+</script>
+</body></html>

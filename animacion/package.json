@@ -1,0 +1,5 @@
+{
+  "name": "animacion-cepillo",
+  "private": true,
+  "dependencies": { "playwright": "*", "three": "0.160.0" }
+}

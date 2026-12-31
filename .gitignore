@@ -1,0 +1,4 @@
+node_modules/
+animacion/salida/
+.env*
+*.log
