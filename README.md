@@ -58,6 +58,7 @@ En `.claude/skills/` hay copias de estas skills para Claude Code:
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) 0.10.87 (Apache 2.0), commit `dd3cad8`: las seis skills principales (`hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `reverse-any-video` y `style-sampling`). Envía datos de uso a HeyGen; se apaga con la variable `HYPERFRAMES_NO_TELEMETRY=1`.
 - `claude-animation-base`: kit de [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) (MIT), commit `0ac8bf2`. No traía skill; el `SKILL.md` es de este repositorio. Su personaje, Clawd, es de Anthropic: no usarlo en anuncios.
 - `paper-shaders`: guía propia para usar [paper-design/shaders](https://github.com/paper-design/shaders) 0.0.84 (Apache 2.0), fondos animados para páginas.
+- [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) (MIT), commit `75d81f7`: páginas que se animan al bajar. Generar imágenes con Kie.ai es opcional, cuesta dinero y necesita una clave propia; no la guardes en este repositorio.
 
 ## MCP de Playwright
 
