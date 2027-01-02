@@ -70,6 +70,9 @@ En `.claude/skills/` hay copias de estas skills para Claude Code:
 - `flutter-animations`: de [MADTeacher/mad-agents-skills](https://github.com/MADTeacher/mad-agents-skills) (MIT), commit `2fb67e3`. Solo sirve para apps hechas con Flutter.
 - `css-animations`: de [agents-inc/skills](https://github.com/agents-inc/skills) (MIT), commit `845a1f2`. Animaciones sin JavaScript. Hay muchas skills con este nombre; esta es la versión general para páginas.
 - `motionsites`: las cinco skills de [Motionsites-AI/claude-skill](https://github.com/Motionsites-AI/claude-skill) 3.3.0 (MIT), commit `f698710`: páginas que parecen una película. Sin sus 16 ejemplos ni su galería, porque su licencia no permite copiarlos a un repositorio público, y sin su línea de publicidad.
+- `gsap`: las ocho guías oficiales de [greensock/gsap-skills](https://github.com/greensock/gsap-skills) (MIT), commit `aed9cfd`, reunidas en una sola skill: animación por pasos, al bajar la página y por letras.
+- `lenis`: skill oficial de [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) (MIT), commit `a115fba`. Desplazamiento suave.
+- `react-bits`: skill oficial de [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) (MIT + Commons Clause), commit `4c1952c`. Solo la guía; los componentes se bajan por proyecto y no se pueden revender. Son para páginas hechas en React.
 
 ## MCP de Playwright
 
