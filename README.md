@@ -58,6 +58,11 @@ En `.claude/skills/` hay copias de estas skills para Claude Code:
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) 0.10.87 (Apache 2.0), commit `dd3cad8`: las seis skills principales (`hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `reverse-any-video` y `style-sampling`). Envía datos de uso a HeyGen; se apaga con la variable `HYPERFRAMES_NO_TELEMETRY=1`.
 - `claude-animation-base`: kit de [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) (MIT), commit `0ac8bf2`. No traía skill; el `SKILL.md` es de este repositorio. Su personaje, Clawd, es de Anthropic: no usarlo en anuncios.
 - `paper-shaders`: guía propia para usar [paper-design/shaders](https://github.com/paper-design/shaders) 0.0.84 (Apache 2.0), fondos animados para páginas.
+- [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) (MIT), commit `75d81f7`: páginas que se animan al bajar. Generar imágenes con Kie.ai es opcional, cuesta dinero y necesita una clave propia; no la guardes en este repositorio.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (MIT), commit `c018488`: cambios de código mínimos, más revisión y auditoría. Solo se copiaron sus skills, no sus hooks.
+- [heydamir/unslop](https://github.com/heydamir/unslop) de Damir Sokolovsky (CC BY 4.0), commit `86c7e48`: quita el aspecto de IA a una página.
+- [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) (Apache 2.0), `v0.2.0`: diseñar con contexto y revisar con ojos nuevos. Es un plugin declarado en `.claude/settings.json`; se usa con `/egm:egm`.
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) (MIT), 1.6.3: lee YouTube, Reddit y otras redes. Es un programa y no está en este repositorio. Se instala en cada computadora con su [guía](https://github.com/Panniantong/Agent-Reach/blob/main/docs/install.md); el paquete `agent-reach` de PyPI no es el suyo.
 
 ## MCP de Playwright
 

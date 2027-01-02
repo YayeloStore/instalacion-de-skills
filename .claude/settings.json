@@ -41,5 +41,17 @@
   },
   "enabledMcpjsonServers": [
     "playwright"
-  ]
+  ],
+  "extraKnownMarketplaces": {
+    "egm": {
+      "source": {
+        "source": "github",
+        "repo": "google/elephant-goldfish-model",
+        "ref": "v0.2.0"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "egm@egm": true
+  }
 }
