@@ -8,6 +8,14 @@ Página de venta del cepillo quitapelos de Yayelo Store. Al bajar, 120 cuadros m
 
 Página publicada: https://yayelostore.github.io/instalacion-de-skills/
 
+## Proyector de astronauta
+
+`astronauta/` es otra página de venta, independiente de la del cepillo. Publicada queda en https://yayelostore.github.io/instalacion-de-skills/astronauta/
+
+- `index.html`: textos, precio ($18.99) y enlaces de compra de los dos modelos. El precio no se actualiza solo si cambia en Shopify.
+- `control.js`: el control remoto de prueba y la barra de compra en celular.
+- `img/`: fotos del proveedor recortadas. `cuarto.webp`, `n-*.webp` y `estrellas.webp` forman el montaje del cuarto.
+
 ## Publicar en GitHub Pages
 
 1. Settings > General > Danger Zone > Change visibility > Public.
