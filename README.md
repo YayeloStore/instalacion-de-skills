@@ -43,4 +43,4 @@ Están en `index.html`. El precio ($19.99) no se actualiza solo si cambia en Sho
 En `.claude/skills/` hay copias de estas skills para Claude Code:
 
 - [emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT), commit `f5ea3bc`
-- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) 4.13.24 (Apache 2.0), commit `a4c4862`, sin el hook automático
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) 4.13.24 (Apache 2.0), commit `a4c4862`. Su hook revisa el diseño en cada edición (`.claude/settings.json`); se apaga con `/impeccable hooks off`
