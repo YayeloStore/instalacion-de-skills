@@ -63,6 +63,16 @@ En `.claude/skills/` hay copias de estas skills para Claude Code:
 - [heydamir/unslop](https://github.com/heydamir/unslop) de Damir Sokolovsky (CC BY 4.0), commit `86c7e48`: quita el aspecto de IA a una página.
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) (Apache 2.0), `v0.2.0`: diseñar con contexto y revisar con ojos nuevos. Es un plugin declarado en `.claude/settings.json`; se usa con `/egm:egm`.
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) (MIT), 1.6.3: lee YouTube, Reddit y otras redes. Es un programa y no está en este repositorio. Se instala en cada computadora con su [guía](https://github.com/Panniantong/Agent-Reach/blob/main/docs/install.md); el paquete `agent-reach` de PyPI no es el suyo.
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (MIT), commit `4904191`: buscador local de estilos, colores, letras y reglas de diseño. Solo la skill principal, sin sus pruebas.
+- [soyenriquerocha/claude-webkit](https://github.com/soyenriquerocha/claude-webkit) (MIT), commit `4764e42`: crea una web en Next.js con un cuestionario en español. Adaptada como skill para que sus reglas no afecten al resto del repositorio; sus permisos automáticos no se copiaron.
+- [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) (MIT), commit `9dd1234`: 3D para la web con three.js r188. Sus 18 skills están juntas como fichas dentro de `threejs`.
+- `animation-designer`: de [daffy0208/ai-dev-standards](https://github.com/daffy0208/ai-dev-standards) (MIT), commit `32c3241`. Animaciones listas para páginas en React.
+- `flutter-animations`: de [MADTeacher/mad-agents-skills](https://github.com/MADTeacher/mad-agents-skills) (MIT), commit `2fb67e3`. Solo sirve para apps hechas con Flutter.
+- `css-animations`: de [agents-inc/skills](https://github.com/agents-inc/skills) (MIT), commit `845a1f2`. Animaciones sin JavaScript. Hay muchas skills con este nombre; esta es la versión general para páginas.
+- `motionsites`: las cinco skills de [Motionsites-AI/claude-skill](https://github.com/Motionsites-AI/claude-skill) 3.3.0 (MIT), commit `f698710`: páginas que parecen una película. Sin sus 16 ejemplos ni su galería, porque su licencia no permite copiarlos a un repositorio público, y sin su línea de publicidad.
+- `gsap`: las ocho guías oficiales de [greensock/gsap-skills](https://github.com/greensock/gsap-skills) (MIT), commit `aed9cfd`, reunidas en una sola skill: animación por pasos, al bajar la página y por letras.
+- `lenis`: skill oficial de [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) (MIT), commit `a115fba`. Desplazamiento suave.
+- `react-bits`: skill oficial de [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) (MIT + Commons Clause), commit `4c1952c`. Solo la guía; los componentes se bajan por proyecto y no se pueden revender. Son para páginas hechas en React.
 
 ## MCP de Playwright
 
