@@ -26,3 +26,6 @@ animacion/salida/
 **/.impeccable/live/deferred-svelte-component-accepts.json
 **/.impeccable/live/*.png
 # impeccable-ignore-end
+
+# Archivos de trabajo de Taste Skill
+**/.taste-skill/
