@@ -53,6 +53,7 @@ En `.claude/skills/` hay copias de estas skills para Claude Code:
 - [emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT), commit `f5ea3bc`
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) 4.13.24 (Apache 2.0), commit `a4c4862`. Su hook revisa el diseño en cada edición (`.claude/settings.json`); se apaga con `/impeccable hooks off`
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) 2.6.0 (MIT), versión compacta: `design-taste-frontend`
+- [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) (MIT), commit `a2feb21`: las once skills `yt-*` para YouTube. La plantilla de voz está en `yt-script/voice-plantilla.md`
 
 ## MCP de Playwright
 
