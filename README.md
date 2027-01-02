@@ -63,6 +63,8 @@ En `.claude/skills/` hay copias de estas skills para Claude Code:
 - [heydamir/unslop](https://github.com/heydamir/unslop) de Damir Sokolovsky (CC BY 4.0), commit `86c7e48`: quita el aspecto de IA a una página.
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) (Apache 2.0), `v0.2.0`: diseñar con contexto y revisar con ojos nuevos. Es un plugin declarado en `.claude/settings.json`; se usa con `/egm:egm`.
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) (MIT), 1.6.3: lee YouTube, Reddit y otras redes. Es un programa y no está en este repositorio. Se instala en cada computadora con su [guía](https://github.com/Panniantong/Agent-Reach/blob/main/docs/install.md); el paquete `agent-reach` de PyPI no es el suyo.
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (MIT), commit `4904191`: buscador local de estilos, colores, letras y reglas de diseño. Solo la skill principal, sin sus pruebas.
+- [soyenriquerocha/claude-webkit](https://github.com/soyenriquerocha/claude-webkit) (MIT), commit `4764e42`: crea una web en Next.js con un cuestionario en español. Adaptada como skill para que sus reglas no afecten al resto del repositorio; sus permisos automáticos no se copiaron.
 
 ## MCP de Playwright
 
