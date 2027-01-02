@@ -37,3 +37,10 @@ Están en `index.html`. El precio ($19.99) no se actualiza solo si cambia en Sho
     node capturas.js 390x844     # capturas para revisar
 
 `render.js full` y `macro.js` reemplazan las imágenes de `h/` y `v/`.
+
+## Skills de diseño
+
+En `.claude/skills/` hay copias de estas skills para Claude Code:
+
+- [emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT), commit `f5ea3bc`
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) 4.13.24 (Apache 2.0), commit `a4c4862`, sin el hook automático
