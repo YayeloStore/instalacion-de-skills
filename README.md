@@ -54,6 +54,10 @@ En `.claude/skills/` hay copias de estas skills para Claude Code:
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) 4.13.24 (Apache 2.0), commit `a4c4862`. Su hook revisa el diseño en cada edición (`.claude/settings.json`); se apaga con `/impeccable hooks off`
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) 2.6.0 (MIT), versión compacta: `design-taste-frontend`
 - [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) (MIT), commit `a2feb21`: las once skills `yt-*` para YouTube. La plantilla de voz está en `yt-script/voice-plantilla.md`
+- [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar), commit `439b98a`: videos hechos con código en 99 estilos. El código es MIT y las guías CC BY-NC 4.0; los videos que hagas son tuyos, también para vender. La primera vez descarga su biblioteca de estilos.
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) 0.10.87 (Apache 2.0), commit `dd3cad8`: las seis skills principales (`hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `reverse-any-video` y `style-sampling`). Envía datos de uso a HeyGen; se apaga con la variable `HYPERFRAMES_NO_TELEMETRY=1`.
+- `claude-animation-base`: kit de [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) (MIT), commit `0ac8bf2`. No traía skill; el `SKILL.md` es de este repositorio. Su personaje, Clawd, es de Anthropic: no usarlo en anuncios.
+- `paper-shaders`: guía propia para usar [paper-design/shaders](https://github.com/paper-design/shaders) 0.0.84 (Apache 2.0), fondos animados para páginas.
 
 ## MCP de Playwright
 
